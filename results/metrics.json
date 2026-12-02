@@ -1,0 +1,148 @@
+{
+  "dataset": {
+    "rows": 569,
+    "columns_raw": 31,
+    "features_used": 10,
+    "benign": 357,
+    "malignant": 212,
+    "missing_values": 0
+  },
+  "regression": {
+    "model": "Linear Regression",
+    "target": "mean_area",
+    "features": [
+      "mean_texture",
+      "mean_smoothness",
+      "mean_compactness",
+      "mean_concavity",
+      "mean_concave_points",
+      "mean_symmetry",
+      "mean_fractal_dimension"
+    ],
+    "mse": 13945.651852516314,
+    "rmse": 118.09170949950854,
+    "r2": 0.879061004826181,
+    "mean_target": 654.8891036906855,
+    "r2_with_shortcut_features": 0.9836743305994217,
+    "top_coefficients": {
+      "mean_concave_points": 366.73,
+      "mean_fractal_dimension": -116.6,
+      "mean_smoothness": -48.17
+    }
+  },
+  "classification": {
+    "model": "Logistic Regression",
+    "features": [
+      "mean_radius",
+      "mean_texture",
+      "mean_perimeter",
+      "mean_area",
+      "mean_smoothness",
+      "mean_compactness",
+      "mean_concavity",
+      "mean_concave_points",
+      "mean_symmetry",
+      "mean_fractal_dimension"
+    ],
+    "test_size": 114,
+    "accuracy": 0.9298245614035088,
+    "precision": 0.8863636363636364,
+    "recall": 0.9285714285714286,
+    "f1": 0.9069767441860465,
+    "tn": 67,
+    "fp": 5,
+    "fn": 3,
+    "tp": 39,
+    "threshold_table": [
+      {
+        "threshold": 0.5,
+        "precision": 0.886,
+        "recall": 0.929,
+        "missed_cancers (FN)": 3,
+        "false_alarms (FP)": 5
+      },
+      {
+        "threshold": 0.4,
+        "precision": 0.87,
+        "recall": 0.952,
+        "missed_cancers (FN)": 2,
+        "false_alarms (FP)": 6
+      },
+      {
+        "threshold": 0.3,
+        "precision": 0.816,
+        "recall": 0.952,
+        "missed_cancers (FN)": 2,
+        "false_alarms (FP)": 9
+      },
+      {
+        "threshold": 0.2,
+        "precision": 0.8,
+        "recall": 0.952,
+        "missed_cancers (FN)": 2,
+        "false_alarms (FP)": 10
+      }
+    ]
+  },
+  "clustering": {
+    "model": "K-Means",
+    "chosen_k": 2,
+    "silhouette": 0.3945932646429975,
+    "silhouette_by_k": {
+      "2": 0.3945932646429975,
+      "3": 0.33216176880754594,
+      "4": 0.2943881895615021,
+      "5": 0.21718150243189863,
+      "6": 0.2060698074979791,
+      "7": 0.19481151577806757,
+      "8": 0.1986561109899603,
+      "9": 0.19762539533414475,
+      "10": 0.1883948902345261
+    },
+    "inertia_by_k": {
+      "1": 5690.000000000002,
+      "2": 3481.4878321327406,
+      "3": 2851.049229817686,
+      "4": 2491.195453163159,
+      "5": 2189.201830001407,
+      "6": 2022.6569423819938,
+      "7": 1889.5687283402049,
+      "8": 1769.9795477109838,
+      "9": 1684.986503281817,
+      "10": 1594.4263572259945
+    },
+    "cluster_sizes": {
+      "0": 400,
+      "1": 169
+    },
+    "cluster_profile": [
+      {
+        "cluster": 0,
+        "mean_radius": 12.461,
+        "mean_area": 489.826,
+        "mean_concavity": 0.048,
+        "mean_concave_points": 0.028,
+        "size": 400
+      },
+      {
+        "cluster": 1,
+        "mean_radius": 18.07,
+        "mean_area": 1045.57,
+        "mean_concavity": 0.185,
+        "mean_concave_points": 0.099,
+        "size": 169
+      }
+    ],
+    "crosstab": {
+      "0": {
+        "Benign": 351,
+        "Malignant": 49
+      },
+      "1": {
+        "Benign": 6,
+        "Malignant": 163
+      }
+    },
+    "purity": 0.9033391915641477
+  }
+}
